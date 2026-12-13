@@ -1,0 +1,159 @@
+<title>Co dziś jemy · Privacy</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap">
+<style>
+/* Layout: one readable column, language switch at the top, sections as a plain legal document */
+:root{
+  --bg:#ffffff;--surface:#f2f5f1;--line:#e3e8e4;--ink:#17221b;--ink-2:#5b6b60;--accent:#1e6b43;--accent-soft:#dcebe0;
+  --f:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#121815;--surface:#1a221e;--line:#2f3b35;--ink:#e8eee9;--ink-2:#a9b6ae;--accent:#6cc08f;--accent-soft:#1f3a2a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121815;--surface:#1a221e;--line:#2f3b35;--ink:#e8eee9;--ink-2:#a9b6ae;--accent:#6cc08f;--accent-soft:#1f3a2a;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 var(--f);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 56px}
+.wrap{max-width:680px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
+header{display:flex;align-items:center;gap:12px}
+.logo{width:44px;height:44px;border-radius:11px;background:linear-gradient(140deg,#2a8a57,#17573a);display:grid;place-items:center;flex:none}
+.logo svg{width:28px;height:28px}
+h1{font-size:26px;font-weight:800;letter-spacing:-.02em;margin:0;line-height:1.15;text-wrap:balance}
+header small{display:block;color:var(--ink-2);font-size:13px}
+nav{display:flex;gap:4px;background:var(--surface);padding:4px;border-radius:12px;width:max-content;max-width:100%}
+nav a{padding:7px 14px;border-radius:9px;text-decoration:none;color:var(--ink-2);font-weight:600;font-size:14px}
+nav a[aria-current="true"]{background:var(--bg);color:var(--ink);box-shadow:0 1px 3px rgb(0 0 0 / .12)}
+nav a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h2{font-size:18px;margin:18px 0 2px;letter-spacing:-.01em}
+p,li{color:var(--ink);max-width:65ch}
+ul{padding-left:20px;margin:6px 0}
+li{margin:4px 0}
+.note{background:var(--accent-soft);border-radius:12px;padding:12px 14px;font-size:15px}
+.muted{color:var(--ink-2);font-size:14px}
+code{font-family:ui-monospace,Menlo,monospace;font-size:.92em;background:var(--surface);padding:1px 5px;border-radius:5px}
+</style>
+
+<div class="wrap">
+<header>
+  <div class="logo" aria-hidden="true"><svg viewBox="0 0 1024 1024"><circle cx="700" cy="300" r="92" fill="#f2b630"/><path d="M210 520h604a302 280 0 0 1-604 0z" fill="#fff"/><rect x="180" y="476" width="664" height="64" rx="32" fill="#fff"/><path d="M372 230c-40 52 40 80 0 150M512 200c-40 52 40 80 0 150" fill="none" stroke="#fff" stroke-width="40" stroke-linecap="round"/></svg></div>
+  <div><h1 id="t">Polityka prywatności</h1><small id="u">Co dziś jemy · aktualizacja: 11 listopada 2026</small></div>
+</header>
+<nav style="flex-wrap:wrap"><a href="#pl" data-l="pl">Polski</a><a href="#en" data-l="en">English</a><a href="#de" data-l="de">Deutsch</a><a href="#fr" data-l="fr">Français</a><a href="#es" data-l="es">Español</a><a href="#it" data-l="it">Italiano</a><a href="#pt" data-l="pt">Português</a><a href="#ru" data-l="ru">Русский</a><a href="#uk" data-l="uk">Українська</a><a href="#zh" data-l="zh">中文</a></nav>
+
+<section data-l="pl">
+<p class="note"><b>W skrócie:</b> zbieramy tylko to, czego aplikacja potrzebuje do działania. Nie ma reklam, śledzenia ani sprzedaży danych. Dane możesz pobrać i usunąć w aplikacji: <b>Ustawienia → Prywatność i pomoc</b>.</p>
+<h2>Kto odpowiada za dane</h2><p>Administratorem danych jest autor aplikacji „Co dziś jemy”. Kontakt: <a href="mailto:frasalabura@gmail.com">frasalabura@gmail.com</a>.</p>
+<h2>Jakie dane zbieramy</h2><ul>
+<li><b>Konto</b> (opcjonalne): adres e-mail i hasło (hasło wyłącznie w formie zaszyfrowanej).</li>
+<li><b>Twoje treści:</b> przepisy, plany posiłków, listy zakupów, spiżarnia, obserwowane ceny, ustawienia profilu (np. liczba osób, dieta, alergie, ulubione sklepy) oraz paragony, które dodajesz.</li>
+<li><b>Kod pocztowy</b> (opcjonalny, pytanie przy pierwszym uruchomieniu można pominąć): służy do pokazywania sklepów w okolicy i do anonimowych statystyk regionalnych.</li>
+<li><b>Dom i rodzina</b> (opcjonalnie): nazwa domu, imiona/nazwy domowników i wspólne listy — widoczne tylko dla osób, które dołączyły do Twojego domu kodem lub QR.</li>
+<li><b>Ceny od społeczności</b> (opcjonalnie, domyślnie wyłączone): anonimowo udostępniasz ceny z paragonów (produkt, sieć, cena, data) — bez danych osobowych. Zgłoszenia możesz usunąć w ustawieniach.</li>
+<li><b>Zdjęcia:</b> zdjęcia przepisów, które sam dodajesz.</li></ul>
+<h2>Co dzieje się tylko na Twoim telefonie</h2><ul>
+<li>Odczyt tekstu z paragonów (Apple Vision) i skanowanie kodów kreskowych odbywają się na iPhonie.</li>
+<li>Dyktowanie korzysta z rozpoznawania mowy Apple; jeśli urządzenie nie obsługuje go lokalnie, nagranie przetwarza Apple zgodnie ze swoją polityką prywatności.</li>
+<li>Przypomnienia i alerty cenowe to powiadomienia lokalne. Bez konta wszystkie dane zostają na urządzeniu.</li></ul>
+<h2>Komu przekazujemy dane</h2><ul>
+<li><b>Supabase</b> (serwery w UE, Frankfurt): konto, Twoje treści, wspólny dom, anonimowe ceny. Z tego serwera pobieramy też gazetki i katalog produktów.</li>
+<li><b>Open Food Facts / Open Beauty Facts / Open Products Facts:</b> wysyłamy tylko numer kodu kreskowego albo nazwę produktu, aby znaleźć nazwę i zdjęcie.</li>
+</ul>
+<p>Nie sprzedajemy danych, nie używamy ich do reklam i nie korzystamy z narzędzi śledzących.</p>
+<h2>Jak długo przechowujemy dane</h2><p>Do czasu usunięcia konta lub danych. Po usunięciu konta Twoje dane i zdjęcia są kasowane z serwera; anonimowe ceny nie są powiązane z Tobą.</p>
+<h2>Twoje prawa (RODO)</h2><p>Masz prawo do dostępu do danych, ich poprawienia, usunięcia, ograniczenia przetwarzania, sprzeciwu i przeniesienia. Kopię danych pobierzesz w aplikacji (<b>Pobierz moje dane</b>), a usuniesz je przyciskiem <b>Usuń konto</b> lub <b>Usuń dane z tego urządzenia</b>. Możesz też napisać na adres kontaktowy albo złożyć skargę do Prezesa UODO.</p>
+<h2>Dzieci</h2><p>Aplikacja nie jest przeznaczona dla dzieci poniżej 13 lat.</p>
+<h2>Zmiany</h2><p>O ważnych zmianach poinformujemy w aplikacji. Aktualna wersja jest zawsze dostępna w Ustawieniach.</p>
+</section>
+<section data-l="en" hidden>
+<p class="note"><b>In short:</b> we only collect what the app needs to work. No ads, no tracking, no selling of data. You can download and delete your data in the app: <b>Settings → Privacy &amp; help</b>.</p>
+<h2>Who is responsible</h2><p>The data controller is the author of the “Co dziś jemy” app. Contact: <a href="mailto:frasalabura@gmail.com">frasalabura@gmail.com</a>.</p>
+<h2>What we collect</h2><ul>
+<li><b>Account</b> (optional): e-mail address and password (stored only in hashed form).</li>
+<li><b>Your content:</b> recipes, meal plans, shopping lists, pantry, watched prices, profile settings (e.g. household size, diet, allergies, favourite shops) and receipts you add.</li>
+<li><b>Postal code</b> (optional, can be skipped at first launch): used to show nearby shops and for anonymous regional statistics.</li>
+<li><b>Home &amp; family</b> (optional): home name, members' names and shared lists — visible only to people who joined your home with a code or QR.</li>
+<li><b>Community prices</b> (optional, off by default): you anonymously share prices from receipts (product, chain, price, date) — no personal data. You can delete your reports in settings.</li>
+<li><b>Photos:</b> recipe photos you add yourself.</li></ul>
+<h2>What stays on your phone</h2><ul><li>Receipt text recognition (Apple Vision) and barcode scanning run on the iPhone.</li><li>Voice input uses Apple speech recognition; if not available on-device, audio is processed by Apple under its privacy policy.</li><li>Reminders and price alerts are local notifications. Without an account all data stays on the device.</li></ul>
+<h2>Who we share data with</h2><ul><li><b>Supabase</b> (EU servers, Frankfurt): account, your content, shared home, anonymous prices. Flyers and the product catalogue are downloaded from it.</li><li><b>Open Food / Beauty / Products Facts:</b> only a barcode number or product name is sent to find the product name and photo.</li></ul>
+<p>We do not sell data, use it for advertising or use tracking tools.</p>
+<h2>Retention</h2><p>Until you delete your account or data. When you delete your account, your data and photos are erased from the server; anonymous prices are not linked to you.</p>
+<h2>Your rights (GDPR)</h2><p>You have the right to access, correct, delete, restrict, object to and port your data. Download a copy in the app (<b>Download my data</b>) and delete it with <b>Delete account</b> or <b>Delete data from this device</b>. You can also write to the contact address or lodge a complaint with the Polish supervisory authority (UODO).</p>
+<h2>Children</h2><p>The app is not intended for children under 13.</p><h2>Changes</h2><p>We will announce important changes in the app. The current version is always available in Settings.</p>
+</section>
+<section data-l="de" hidden>
+<p class="note"><b>Kurz gesagt:</b> Wir erfassen nur, was die App zum Funktionieren braucht. Keine Werbung, kein Tracking, kein Verkauf von Daten. Daten herunterladen und löschen: <b>Einstellungen → Datenschutz &amp; Hilfe</b>.</p>
+<h2>Verantwortlicher</h2><p>Verantwortlich ist der Autor der App „Co dziś jemy“. Kontakt: <a href="mailto:frasalabura@gmail.com">frasalabura@gmail.com</a>.</p>
+<h2>Welche Daten wir erfassen</h2><ul><li><b>Konto</b> (optional): E-Mail und Passwort (nur verschlüsselt gespeichert).</li><li><b>Deine Inhalte:</b> Rezepte, Essenspläne, Einkaufslisten, Vorrat, beobachtete Preise, Profileinstellungen (z. B. Haushaltsgröße, Ernährung, Allergien, Lieblingsläden) und Kassenbons.</li><li><b>Postleitzahl</b> (optional, beim ersten Start überspringbar): für Läden in der Nähe und anonyme regionale Statistiken.</li><li><b>Haus &amp; Familie</b> (optional): Name des Haushalts, Namen der Mitglieder und gemeinsame Listen – nur für Personen sichtbar, die per Code oder QR beigetreten sind.</li><li><b>Community-Preise</b> (optional, standardmäßig aus): anonyme Preise aus Kassenbons (Produkt, Kette, Preis, Datum), ohne personenbezogene Daten.</li><li><b>Fotos:</b> Rezeptfotos, die du hinzufügst.</li></ul>
+<h2>Was nur auf deinem Telefon passiert</h2><ul><li>Texterkennung von Kassenbons (Apple Vision) und Barcode-Scan laufen auf dem iPhone.</li><li>Erinnerungen und Preisalarme sind lokale Mitteilungen. Ohne Konto bleiben alle Daten auf dem Gerät.</li></ul>
+<h2>Empfänger</h2><ul><li><b>Supabase</b> (Server in der EU, Frankfurt): Konto, Inhalte, gemeinsamer Haushalt, anonyme Preise; von dort laden wir Prospekte und den Produktkatalog.</li><li><b>Open Food / Beauty / Products Facts:</b> nur Barcode oder Produktname.</li></ul><p>Wir verkaufen keine Daten, nutzen sie nicht für Werbung und setzen keine Tracking-Tools ein.</p>
+<h2>Speicherdauer</h2><p>Bis zur Löschung des Kontos oder der Daten.</p><h2>Deine Rechte (DSGVO)</h2><p>Auskunft, Berichtigung, Löschung, Einschränkung, Widerspruch und Datenübertragbarkeit. Kopie über <b>Meine Daten herunterladen</b>, Löschung über <b>Konto löschen</b> oder <b>Daten von diesem Gerät löschen</b>. Beschwerde bei der polnischen Aufsichtsbehörde (UODO) möglich.</p><h2>Kinder</h2><p>Die App ist nicht für Kinder unter 13 Jahren bestimmt.</p>
+</section>
+<section data-l="fr" hidden>
+<p class="note"><b>En bref :</b> nous ne collectons que ce dont l'app a besoin. Pas de publicité, pas de pistage, pas de vente de données. Télécharger et supprimer vos données : <b>Réglages → Confidentialité et aide</b>.</p>
+<h2>Responsable</h2><p>Le responsable du traitement est l'auteur de l'app « Co dziś jemy ». Contact : <a href="mailto:frasalabura@gmail.com">frasalabura@gmail.com</a>.</p>
+<h2>Données collectées</h2><ul><li><b>Compte</b> (facultatif) : e-mail et mot de passe (stocké uniquement chiffré).</li><li><b>Vos contenus :</b> recettes, menus, listes de courses, placard, prix suivis, réglages du profil et tickets de caisse ajoutés.</li><li><b>Code postal</b> (facultatif) : magasins proches et statistiques régionales anonymes.</li><li><b>Maison et famille</b> (facultatif) : nom du foyer, noms des membres et listes partagées, visibles seulement par les personnes ayant rejoint avec un code ou un QR.</li><li><b>Prix communautaires</b> (facultatif, désactivé par défaut) : prix anonymes issus des tickets.</li><li><b>Photos</b> de recettes que vous ajoutez.</li></ul>
+<h2>Ce qui reste sur votre téléphone</h2><ul><li>Lecture des tickets (Apple Vision) et scan des codes-barres sur l'iPhone.</li><li>Rappels et alertes de prix : notifications locales. Sans compte, tout reste sur l'appareil.</li></ul>
+<h2>Destinataires</h2><ul><li><b>Supabase</b> (serveurs UE, Francfort) : compte, contenus, foyer partagé, prix anonymes ; prospectus et catalogue téléchargés depuis ce serveur.</li><li><b>Open Food / Beauty / Products Facts</b> : uniquement code-barres ou nom du produit.</li></ul><p>Nous ne vendons pas vos données et n'utilisons aucun outil de pistage.</p>
+<h2>Conservation</h2><p>Jusqu'à la suppression du compte ou des données.</p><h2>Vos droits (RGPD)</h2><p>Accès, rectification, effacement, limitation, opposition et portabilité. Copie via <b>Télécharger mes données</b>, suppression via <b>Supprimer le compte</b> ou <b>Supprimer les données de cet appareil</b>. Réclamation possible auprès de l'autorité polonaise (UODO).</p><h2>Enfants</h2><p>L'app n'est pas destinée aux moins de 13 ans.</p>
+</section>
+<section data-l="es" hidden>
+<p class="note"><b>En resumen:</b> solo recogemos lo que la app necesita. Sin anuncios, sin rastreo, sin venta de datos. Descarga y borra tus datos en <b>Ajustes → Privacidad y ayuda</b>.</p>
+<h2>Responsable</h2><p>El responsable es el autor de la app «Co dziś jemy». Contacto: <a href="mailto:frasalabura@gmail.com">frasalabura@gmail.com</a>.</p>
+<h2>Datos que recogemos</h2><ul><li><b>Cuenta</b> (opcional): correo y contraseña (solo cifrada).</li><li><b>Tus contenidos:</b> recetas, menús, listas de la compra, despensa, precios seguidos, ajustes del perfil y tickets que añades.</li><li><b>Código postal</b> (opcional): tiendas cercanas y estadísticas regionales anónimas.</li><li><b>Casa y familia</b> (opcional): nombre del hogar, nombres de los miembros y listas compartidas, visibles solo para quien se une con código o QR.</li><li><b>Precios de la comunidad</b> (opcional, desactivado por defecto): precios anónimos de tickets.</li><li><b>Fotos</b> de recetas que añades.</li></ul>
+<h2>Lo que queda en tu teléfono</h2><ul><li>Lectura de tickets (Apple Vision) y escaneo de códigos de barras en el iPhone.</li><li>Recordatorios y alertas de precio son notificaciones locales. Sin cuenta, todo queda en el dispositivo.</li></ul>
+<h2>Destinatarios</h2><ul><li><b>Supabase</b> (servidores en la UE, Fráncfort): cuenta, contenidos, hogar compartido, precios anónimos; de ahí se descargan folletos y catálogo.</li><li><b>Open Food / Beauty / Products Facts:</b> solo código de barras o nombre del producto.</li></ul><p>No vendemos datos ni usamos herramientas de rastreo.</p>
+<h2>Conservación</h2><p>Hasta que borres la cuenta o los datos.</p><h2>Tus derechos (RGPD)</h2><p>Acceso, rectificación, supresión, limitación, oposición y portabilidad. Copia con <b>Descargar mis datos</b>; borrado con <b>Eliminar cuenta</b> o <b>Eliminar datos de este dispositivo</b>. Puedes reclamar ante la autoridad polaca (UODO).</p><h2>Menores</h2><p>La app no está dirigida a menores de 13 años.</p>
+</section>
+<section data-l="it" hidden>
+<p class="note"><b>In breve:</b> raccogliamo solo ciò che serve all'app. Niente pubblicità, tracciamento o vendita di dati. Puoi scaricare e cancellare i tuoi dati nell'app: <b>Impostazioni → Privacy e aiuto</b>.</p>
+<h2>Titolare</h2><p>Il titolare del trattamento è l'autore dell'app “Co dziś jemy”. Contatto: <a href="mailto:frasalabura@gmail.com">frasalabura@gmail.com</a>.</p>
+<h2>Dati raccolti</h2><ul><li><b>Account</b> (facoltativo): e-mail e password (solo in forma cifrata).</li><li><b>I tuoi contenuti:</b> ricette, piani, liste della spesa, dispensa, prezzi seguiti, impostazioni del profilo e scontrini che aggiungi.</li><li><b>Codice postale</b> (facoltativo): per mostrare i negozi vicini e per statistiche regionali anonime.</li><li><b>Casa e famiglia</b> (facoltativo): nome della casa, nomi dei membri e liste condivise, visibili solo a chi si è unito con codice o QR.</li><li><b>Prezzi della community</b> (facoltativo, spento di default): condividi in forma anonima prezzi dagli scontrini.</li><li><b>Foto</b> delle ricette che aggiungi.</li></ul>
+<h2>Cosa resta sul telefono</h2><ul><li>Lettura degli scontrini (Apple Vision) e scansione dei codici a barre avvengono sull'iPhone.</li><li>Promemoria e avvisi di prezzo sono notifiche locali. Senza account tutti i dati restano sul dispositivo.</li></ul>
+<h2>A chi trasmettiamo i dati</h2><ul><li><b>Supabase</b> (server UE, Francoforte): account, contenuti, casa condivisa, prezzi anonimi; da qui scarichiamo volantini e catalogo.</li><li><b>Open Food / Beauty / Products Facts:</b> solo codice a barre o nome del prodotto.</li></ul>
+<h2>Conservazione</h2><p>Fino alla cancellazione dell'account o dei dati.</p><h2>I tuoi diritti (GDPR)</h2><p>Accesso, rettifica, cancellazione, limitazione, opposizione e portabilità. Scarica una copia con <b>Scarica i miei dati</b> e cancella con <b>Elimina account</b> o <b>Elimina dati da questo dispositivo</b>. Puoi rivolgerti al Garante polacco (UODO).</p><h2>Minori</h2><p>L'app non è destinata ai minori di 13 anni.</p>
+</section>
+<section data-l="pt" hidden>
+<p class="note"><b>Em resumo:</b> recolhemos apenas o que a app precisa. Sem anúncios, sem rastreamento, sem venda de dados. Descarregar e apagar os teus dados: <b>Definições → Privacidade e ajuda</b>.</p>
+<h2>Responsável</h2><p>O responsável é o autor da app «Co dziś jemy». Contacto: <a href="mailto:frasalabura@gmail.com">frasalabura@gmail.com</a>.</p>
+<h2>Dados recolhidos</h2><ul><li><b>Conta</b> (opcional): e-mail e palavra-passe (apenas cifrada).</li><li><b>Os teus conteúdos:</b> receitas, planos, listas de compras, despensa, preços seguidos, definições do perfil e talões que adicionas.</li><li><b>Código postal</b> (opcional): lojas próximas e estatísticas regionais anónimas.</li><li><b>Casa e família</b> (opcional): nome da casa, nomes dos membros e listas partilhadas, visíveis só para quem entrou com código ou QR.</li><li><b>Preços da comunidade</b> (opcional, desligado por defeito): preços anónimos de talões.</li><li><b>Fotos</b> de receitas que adicionas.</li></ul>
+<h2>O que fica no telemóvel</h2><ul><li>Leitura de talões (Apple Vision) e leitura de códigos de barras no iPhone.</li><li>Lembretes e alertas de preço são notificações locais. Sem conta, tudo fica no dispositivo.</li></ul>
+<h2>Destinatários</h2><ul><li><b>Supabase</b> (servidores na UE, Frankfurt): conta, conteúdos, casa partilhada, preços anónimos; folhetos e catálogo vêm daí.</li><li><b>Open Food / Beauty / Products Facts:</b> apenas código de barras ou nome do produto.</li></ul><p>Não vendemos dados nem usamos ferramentas de rastreamento.</p>
+<h2>Conservação</h2><p>Até apagares a conta ou os dados.</p><h2>Os teus direitos (RGPD)</h2><p>Acesso, retificação, apagamento, limitação, oposição e portabilidade. Cópia em <b>Descarregar os meus dados</b>; apagar com <b>Eliminar conta</b> ou <b>Apagar dados deste dispositivo</b>. Podes reclamar junto da autoridade polaca (UODO).</p><h2>Crianças</h2><p>A app não se destina a menores de 13 anos.</p>
+</section>
+<section data-l="ru" hidden>
+<p class="note"><b>Коротко:</b> мы собираем только то, что нужно для работы приложения. Без рекламы, слежки и продажи данных. Скачать и удалить данные: <b>Настройки → Конфиденциальность и помощь</b>.</p>
+<h2>Ответственное лицо</h2><p>Оператор данных — автор приложения «Co dziś jemy». Контакт: <a href="mailto:frasalabura@gmail.com">frasalabura@gmail.com</a>.</p>
+<h2>Какие данные мы собираем</h2><ul><li><b>Аккаунт</b> (необязательно): e-mail и пароль (только в зашифрованном виде).</li><li><b>Ваш контент:</b> рецепты, планы питания, списки покупок, кладовая, отслеживаемые цены, настройки профиля и добавленные чеки.</li><li><b>Почтовый индекс</b> (необязательно): магазины рядом и анонимная региональная статистика.</li><li><b>Дом и семья</b> (необязательно): название дома, имена участников и общие списки — видны только тем, кто присоединился по коду или QR.</li><li><b>Цены сообщества</b> (необязательно, по умолчанию выключено): анонимные цены из чеков.</li><li><b>Фото</b> рецептов, которые вы добавляете.</li></ul>
+<h2>Что остаётся на телефоне</h2><ul><li>Распознавание чеков (Apple Vision) и сканирование штрихкодов выполняются на iPhone.</li><li>Напоминания и ценовые оповещения — локальные уведомления. Без аккаунта все данные остаются на устройстве.</li></ul>
+<h2>Кому передаются данные</h2><ul><li><b>Supabase</b> (серверы в ЕС, Франкфурт): аккаунт, контент, общий дом, анонимные цены; оттуда загружаются газетки и каталог.</li><li><b>Open Food / Beauty / Products Facts:</b> только штрихкод или название товара.</li></ul><p>Мы не продаём данные и не используем инструменты слежки.</p>
+<h2>Срок хранения</h2><p>До удаления аккаунта или данных.</p><h2>Ваши права (GDPR)</h2><p>Доступ, исправление, удаление, ограничение, возражение и переносимость. Копия — <b>Скачать мои данные</b>; удаление — <b>Удалить аккаунт</b> или <b>Удалить данные с устройства</b>. Можно подать жалобу в польский надзорный орган (UODO).</p><h2>Дети</h2><p>Приложение не предназначено для детей младше 13 лет.</p>
+</section>
+<section data-l="uk" hidden>
+<p class="note"><b>Коротко:</b> ми збираємо лише те, що потрібно для роботи застосунку. Без реклами, стеження та продажу даних. Завантажити й видалити дані: <b>Налаштування → Конфіденційність і допомога</b>.</p>
+<h2>Відповідальна особа</h2><p>Контролер даних — автор застосунку «Co dziś jemy». Контакт: <a href="mailto:frasalabura@gmail.com">frasalabura@gmail.com</a>.</p>
+<h2>Які дані ми збираємо</h2><ul><li><b>Обліковий запис</b> (необов'язково): e-mail і пароль (лише в зашифрованому вигляді).</li><li><b>Ваш вміст:</b> рецепти, плани харчування, списки покупок, комора, відстежувані ціни, налаштування профілю та додані чеки.</li><li><b>Поштовий індекс</b> (необов'язково): магазини поруч і анонімна регіональна статистика.</li><li><b>Дім і родина</b> (необов'язково): назва дому, імена учасників і спільні списки — видно лише тим, хто приєднався за кодом або QR.</li><li><b>Ціни спільноти</b> (необов'язково, вимкнено за замовчуванням): анонімні ціни з чеків.</li><li><b>Фото</b> рецептів, які ви додаєте.</li></ul>
+<h2>Що залишається на телефоні</h2><ul><li>Розпізнавання чеків (Apple Vision) і сканування штрихкодів відбуваються на iPhone.</li><li>Нагадування та цінові сповіщення — локальні. Без облікового запису всі дані залишаються на пристрої.</li></ul>
+<h2>Кому передаємо дані</h2><ul><li><b>Supabase</b> (сервери в ЄС, Франкфурт): обліковий запис, вміст, спільний дім, анонімні ціни; звідти завантажуються газетки й каталог.</li><li><b>Open Food / Beauty / Products Facts:</b> лише штрихкод або назва товару.</li></ul><p>Ми не продаємо дані й не використовуємо інструменти стеження.</p>
+<h2>Строк зберігання</h2><p>До видалення облікового запису або даних.</p><h2>Ваші права (GDPR)</h2><p>Доступ, виправлення, видалення, обмеження, заперечення та перенесення. Копія — <b>Завантажити мої дані</b>; видалення — <b>Видалити обліковий запис</b> або <b>Видалити дані з пристрою</b>. Можна поскаржитися до польського наглядового органу (UODO).</p><h2>Діти</h2><p>Застосунок не призначений для дітей до 13 років.</p>
+</section>
+<section data-l="zh" hidden>
+<p class="note"><b>简而言之：</b>我们只收集应用运行所需的数据。没有广告、没有追踪、不出售数据。下载和删除数据：<b>设置 → 隐私与帮助</b>。</p>
+<h2>数据控制者</h2><p>数据控制者为“Co dziś jemy”应用的作者。联系方式：<a href="mailto:frasalabura@gmail.com">frasalabura@gmail.com</a>。</p>
+<h2>我们收集的数据</h2><ul><li><b>账户</b>（可选）：电子邮件和密码（仅以加密形式存储）。</li><li><b>你的内容：</b>食谱、膳食计划、购物清单、储藏室、关注的价格、个人资料设置及你添加的小票。</li><li><b>邮政编码</b>（可选）：用于显示附近商店和匿名地区统计。</li><li><b>家庭</b>（可选）：家庭名称、成员名字和共享清单，仅对通过代码或二维码加入的人可见。</li><li><b>社区价格</b>（可选，默认关闭）：匿名分享小票上的价格。</li><li>你添加的食谱<b>照片</b>。</li></ul>
+<h2>仅在手机上处理的内容</h2><ul><li>小票文字识别（Apple Vision）和条形码扫描在 iPhone 上完成。</li><li>提醒和价格提醒为本地通知。没有账户时，所有数据都保留在设备上。</li></ul>
+<h2>数据接收方</h2><ul><li><b>Supabase</b>（欧盟服务器，法兰克福）：账户、内容、共享家庭、匿名价格；促销单和商品目录也从这里下载。</li><li><b>Open Food / Beauty / Products Facts：</b>仅发送条形码或商品名称。</li></ul><p>我们不出售数据，也不使用追踪工具。</p>
+<h2>保存期限</h2><p>直到你删除账户或数据。</p><h2>你的权利（GDPR）</h2><p>访问、更正、删除、限制处理、反对和数据可携。通过<b>下载我的数据</b>获取副本，通过<b>删除账户</b>或<b>删除此设备上的数据</b>删除。你也可以向波兰监管机构（UODO）投诉。</p><h2>儿童</h2><p>本应用不面向 13 岁以下儿童。</p>
+</section>
+
+<p class="muted">Co dziś jemy</p>
+</div>
+
+<script>
+(function(){
+  const T={"pl": ["Polityka prywatności", "Co dziś jemy · 29.11.2026"], "en": ["Privacy Policy", "Co dziś jemy · 29.11.2026"], "de": ["Datenschutzerklärung", "Co dziś jemy · 29.11.2026"], "fr": ["Politique de confidentialité", "Co dziś jemy · 29.11.2026"], "es": ["Política de privacidad", "Co dziś jemy · 29.11.2026"], "it": ["Informativa sulla privacy", "Co dziś jemy · 29.11.2026"], "pt": ["Política de privacidade", "Co dziś jemy · 29.11.2026"], "ru": ["Политика конфиденциальности", "Co dziś jemy · 29.11.2026"], "uk": ["Політика конфіденційності", "Co dziś jemy · 29.11.2026"], "zh": ["隐私政策", "Co dziś jemy · 29.11.2026"]};
+  function show(){let l=(location.hash||'').slice(1);if(!T[l])l=(navigator.language||'pl').slice(0,2);if(!T[l])l='pl';
+    document.querySelectorAll('section[data-l]').forEach(s=>s.hidden=s.dataset.l!==l);
+    document.querySelectorAll('nav a').forEach(a=>a.setAttribute('aria-current',String(a.dataset.l===l)));
+    document.getElementById('t').textContent=T[l][0];document.getElementById('u').textContent=T[l][1];document.documentElement.lang=l}
+  window.addEventListener('hashchange',show);show();
+})();
+</script>
